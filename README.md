@@ -38,7 +38,7 @@ Sentry
 ### Clone repo 🔧
 
 ```
-https://github.com/GonzaloVolonterio/nextjs-patient-management-system
+https://github.com/blueneko0827/patients-management-system
 ```
 
 ### Install🔧
